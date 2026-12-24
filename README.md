@@ -1,6 +1,6 @@
 # Job Recommendation System
 
-An intelligent Job Recommendation System that recommends relevant job opportunities based on user skills and years of experience using Machine Learning and NLP.
+An intelligent Job Recommendation System that recommends relevant job opportunities based on user skills and experience using Natural Language Processing and Machine Learning.
 
 ## Features
 - Skill-based job recommendations
@@ -10,35 +10,53 @@ An intelligent Job Recommendation System that recommends relevant job opportunit
 - Cross-Encoder for reranking recommendations
 - Interactive Streamlit web application
 - Job match score visualization
+- Evaluation using Precision@K, Recall@K and NDCG@K
 
 ## Technologies Used
 - Python
-- Pandas and NumPy
+- Pandas
+- NumPy
 - Scikit-learn
 - Sentence Transformers
 - Streamlit
 - Matplotlib
 
-## Project Files
-- jobrecc.py - Job recommendation and evaluation logic
-- stream.py - Streamlit web application
-- LinkedInJobs_MLDataset.csv - Main dataset (not included in this repository)
+## Project Structure
 
-## Dataset
-The application requires LinkedInJobs_MLDataset.csv.
-Obtain the dataset separately and place it in the project folder.
+Job-Recommendation-System/
+│
+├── jobrecc.py
+├── stream.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+
+## Dataset Setup
+
+The application requires:
+
+LinkedInJobs_MLDataset.csv
+
+Download or obtain the dataset separately and place it in the same folder as the Python files.
+
+The dataset is not included in this repository because of its size.
+
+Note: linkedin.csv is not required by the current application and is excluded from GitHub.
 
 ## Installation
 
-Install the required libraries:
+Install the required dependencies:
 
-pip install pandas numpy scikit-learn sentence-transformers streamlit matplotlib
+pip install -r requirements.txt
 
 ## Run the Application
 
 streamlit run stream.py
 
-Note: Update the dataset file path in the Python files to match your local setup before running.
+## Run the Recommendation Script
+
+python jobrecc.py
 
 ## Author
+
 Job Recommendation System Project
