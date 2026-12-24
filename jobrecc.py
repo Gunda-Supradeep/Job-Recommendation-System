@@ -1,13 +1,14 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path
 from sentence_transformers import CrossEncoder, SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 
 # -----------------------------
 # LOAD DATASET
-# -----------------------------
-df = pd.read_csv(
-    r"C:\Users\right\OneDrive\Desktop\job rex\LinkedInJobs_MLDataset.csv"
+DATA_PATH = Path(__file__).resolve().parent / "LinkedInJobs_MLDataset.csv"
+
+df = pd.read_csv(DATA_PATH)
 )
 
 # -----------------------------
@@ -39,7 +40,7 @@ df = df.dropna(subset=["Company", "location"])
 # -----------------------------
 # HANDLE MISSING VALUES
 # -----------------------------
-df["Job Disc"] = df["Job Disc"].fillna("")
+df["Job Desc"] = df["Job Desc"].fillna("")
 df["Job Title"] = df["Job Title"].fillna("")
 df["location"] = df["location"].fillna("")
 
