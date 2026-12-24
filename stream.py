@@ -24,11 +24,10 @@ st.write("Enter your skills and experience to get intelligent job recommendation
 @st.cache_data
 def load_data():
 
-  DATA_PATH = Path(__file__).resolve().parent / "LinkedInJobs_MLDataset.csv"
+    DATA_PATH = Path(__file__).resolve().parent / "LinkedInJobs_MLDataset.csv"
 
-df = pd.read_csv(DATA_PATH)
-
-
+    df = pd.read_csv(DATA_PATH)
+    
     # Select useful columns
     df = df[[
         "Job_Ttl",
