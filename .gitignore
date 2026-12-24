@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project datasets
+LinkedInJobs_MLDataset.csv
+linkedin.csv
