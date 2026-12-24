@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+from pathlib import Path
 from sentence_transformers import CrossEncoder
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -23,9 +24,9 @@ st.write("Enter your skills and experience to get intelligent job recommendation
 @st.cache_data
 def load_data():
 
-    df = pd.read_csv(
-    r"C:\Users\right\OneDrive\Desktop\job rex\LinkedInJobs_MLDataset.csv",
-    
+  DATA_PATH = Path(__file__).resolve().parent / "LinkedInJobs_MLDataset.csv"
+
+df = pd.read_csv(DATA_PATH)
 )
 
     # Select useful columns
