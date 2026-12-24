@@ -9,7 +9,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 DATA_PATH = Path(__file__).resolve().parent / "LinkedInJobs_MLDataset.csv"
 
 df = pd.read_csv(DATA_PATH)
-)
+
 
 # -----------------------------
 # SELECT REQUIRED COLUMNS
